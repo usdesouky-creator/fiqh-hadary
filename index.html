@@ -363,6 +363,12 @@ footer .fhosting {
   color: inherit; padding: 0.2rem 0.75rem; border-radius: 4px;
   cursor: pointer; font-size: 0.8rem; font-family: var(--ff-body);
 }
+/* ─── VIDEOS ─── */
+.video-card { max-width: 820px; margin: 0 auto 2rem; }
+.video-card video { width: 100%; aspect-ratio: 4 / 3; background: #000; border-radius: 8px; display: block; }
+.video-card h3 { margin: 0.9rem 0 0.3rem; font-weight: 700; color: var(--fg); line-height: 1.5; }
+.video-card p { color: var(--muted); font-size: 0.92rem; line-height: 1.8; }
+
 
 /* ─── RESPONSIVE ─── */
 @media (max-width: 600px) {
@@ -396,6 +402,7 @@ footer .fhosting {
     <a href="#studies">دراسات</a>
     <a href="#articles">المقالات</a>
     <a href="#dialogues">الحوارات</a>
+    <a href="#videos">المرئيات</a>
     <a href="#intro">مقدمة الموقع</a>
     <a href="#bio">سيرة ذاتية</a>
   </div>
@@ -637,6 +644,22 @@ footer .fhosting {
   </section>
 
 
+  <!-- VIDEOS -->
+  <section id="videos" class="section">
+    <div class="sec-head">
+      <div class="sec-icon">🎬</div>
+      <h2>المرئيات</h2>
+      <span class="sec-count">١ مقطع</span>
+    </div>
+    <div class="video-card">
+      <video controls preload="metadata" playsinline>
+        <source src="videos/hadeeth-althikrayat-sayed-desouky.mp4" type="video/mp4">
+      </video>
+      <h3>حديث الذكريات مع د. سيد دسوقي</h3>
+      <p>حلقة خاصة من «حديث الذكريات» حول حياة الدكتور سيد دسوقي ونشأته واهتماماته، حاوره فيها الدكتور جاسم المطوع المشرف العام على شبكة العلماء الإلكترونية (٢٠١١).</p>
+    </div>
+  </section>
+
   <!-- INTRO -->
   <section id="intro" class="section">
     <div class="sec-head">
@@ -688,6 +711,7 @@ footer .fhosting {
     <a href="#studies">دراسات</a>
     <a href="#articles">المقالات</a>
     <a href="#dialogues">الحوارات</a>
+    <a href="#videos">المرئيات</a>
     <a href="#intro">مقدمة الموقع</a>
     <a href="#bio">سيرة ذاتية</a>
   </nav>
